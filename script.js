@@ -112,10 +112,10 @@
   ];
   const grade = {
     1: semana, 3: semana,
-    2: [A('06h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('09h00', 'Yoga', 'Profa. Lia', 'Plus'), A('18h30', 'Muay Thai', 'Prof. Davi', 'Elite'), A('19h45', 'Funcional', 'Prof. Rafa', 'Plus'), A('21h00', 'Hyrox', 'Prof. Rafa', 'Elite')],
-    4: [A('07h00', 'Funcional', 'Prof. Rafa', 'Plus'), A('12h15', 'Mobilidade', 'Profa. Lia', 'Plus'), A('18h00', 'Spinning', 'Prof. Bruno', 'Plus'), A('19h15', 'Boxe', 'Prof. Davi', 'Elite'), A('20h30', 'Hyrox', 'Prof. Rafa', 'Elite')],
+    2: [A('06h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('09h00', 'Yoga', 'Profa. Lia', 'Plus'), A('18h30', 'Muay Thai', 'Prof. Davi', 'Elite'), A('19h45', 'Funcional', 'Prof. Rafa', 'Plus'), A('21h00', 'Hyrox', 'Prof. Joao', 'Elite')],
+    4: [A('07h00', 'Funcional', 'Prof. Rafa', 'Plus'), A('12h15', 'Mobilidade', 'Profa. Lia', 'Plus'), A('18h00', 'Spinning', 'Prof. Bruno', 'Plus'), A('19h15', 'Boxe', 'Prof. Davi', 'Elite'), A('20h30', 'Hyrox', 'Prof. Joao', 'Elite')],
     5: [A('06h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('08h00', 'Funcional', 'Profa. Carla', 'Plus'), A('18h00', 'Funcional', 'Prof. Rafa', 'Plus'), A('19h00', 'Yoga', 'Profa. Lia', 'Plus')],
-    6: [A('08h00', 'Aulão de funcional', 'Equipe FitZone', 'Plus'), A('09h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('11h00', 'Boxe', 'Prof. Davi', 'Elite'), A('12h15', 'Hyrox', 'Prof. Rafa', 'Elite')],
+    6: [A('08h00', 'Aulão de funcional', 'Equipe FitZone', 'Plus'), A('09h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('11h00', 'Boxe', 'Prof. Davi', 'Elite'), A('12h15', 'Hyrox', 'Prof. Joao', 'Elite')],
     0: [A('09h00', 'Yoga', 'Profa. Lia', 'Plus'), A('10h30', 'Funcional', 'Prof. Rafa', 'Plus')]
   };
   const ordem = [1, 2, 3, 4, 5, 6, 0];
