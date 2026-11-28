@@ -78,7 +78,7 @@
   const plans = [
     { nome: 'Básico', m: 89, a: 69, feats: [['Musculação livre', 1], ['Avaliação física inicial', 1], ['Horário comercial (6h às 17h)', 1], ['Aulas coletivas', 0], ['Personal training', 0]] },
     { nome: 'Plus', m: 129, a: 99, best: 1, feats: [['Musculação livre, horário integral', 1], ['Funcional, spinning e yoga', 1], ['Avaliação física a cada 3 meses', 1], ['Traga 1 amigo por mês', 1], ['Personal training', 0]] },
-    { nome: 'Elite', m: 199, a: 159, feats: [['Todas as modalidades', 1], ['Boxe e Muay Thai incluídos', 1], ['2 sessões de personal por mês', 1], ['Avaliação física mensal', 1], ['Armário fixo e toalha', 1]] }
+    { nome: 'Elite', m: 199, a: 159, feats: [['Todas as modalidades', 1], ['Boxe, Muay Thai e Hyrox incluídos', 1], ['2 sessões de personal por mês', 1], ['Avaliação física mensal', 1], ['Armário fixo e toalha', 1]] }
   ];
   let billing = 'mensal';
   const msgPlano = n => `Olá! Tenho interesse no plano ${n} (${billing}) da FitZone.`;
@@ -112,10 +112,10 @@
   ];
   const grade = {
     1: semana, 3: semana,
-    2: [A('06h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('09h00', 'Yoga', 'Profa. Lia', 'Plus'), A('18h30', 'Muay Thai', 'Prof. Davi', 'Elite'), A('19h45', 'Funcional', 'Prof. Rafa', 'Plus')],
-    4: [A('07h00', 'Funcional', 'Prof. Rafa', 'Plus'), A('12h15', 'Mobilidade', 'Profa. Lia', 'Plus'), A('18h00', 'Spinning', 'Prof. Bruno', 'Plus'), A('19h15', 'Boxe', 'Prof. Davi', 'Elite')],
+    2: [A('06h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('09h00', 'Yoga', 'Profa. Lia', 'Plus'), A('18h30', 'Muay Thai', 'Prof. Davi', 'Elite'), A('19h45', 'Funcional', 'Prof. Rafa', 'Plus'), A('21h00', 'Hyrox', 'Prof. Rafa', 'Elite')],
+    4: [A('07h00', 'Funcional', 'Prof. Rafa', 'Plus'), A('12h15', 'Mobilidade', 'Profa. Lia', 'Plus'), A('18h00', 'Spinning', 'Prof. Bruno', 'Plus'), A('19h15', 'Boxe', 'Prof. Davi', 'Elite'), A('20h30', 'Hyrox', 'Prof. Rafa', 'Elite')],
     5: [A('06h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('08h00', 'Funcional', 'Profa. Carla', 'Plus'), A('18h00', 'Funcional', 'Prof. Rafa', 'Plus'), A('19h00', 'Yoga', 'Profa. Lia', 'Plus')],
-    6: [A('08h00', 'Aulão de funcional', 'Equipe FitZone', 'Plus'), A('09h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('11h00', 'Boxe', 'Prof. Davi', 'Elite')],
+    6: [A('08h00', 'Aulão de funcional', 'Equipe FitZone', 'Plus'), A('09h30', 'Spinning', 'Prof. Bruno', 'Plus'), A('11h00', 'Boxe', 'Prof. Davi', 'Elite'), A('12h15', 'Hyrox', 'Prof. Rafa', 'Elite')],
     0: [A('09h00', 'Yoga', 'Profa. Lia', 'Plus'), A('10h30', 'Funcional', 'Prof. Rafa', 'Plus')]
   };
   const ordem = [1, 2, 3, 4, 5, 6, 0];
